@@ -1,0 +1,12 @@
+2026-02-26T16:58:19 | INFO     | run | ============================================================
+2026-02-26T16:58:19 | INFO     | run | Job started
+2026-02-26T16:58:19 | INFO     | run | Args — input=data.csv, config=config.yaml, output=metrics.json, log=run.log
+2026-02-26T16:58:19 | INFO     | src.config | Config loaded and validated — seed=42, window=5, version=v1
+2026-02-26T16:58:19 | INFO     | run | Random seed set — numpy.random.seed(42)
+2026-02-26T16:58:19 | INFO     | src.pipeline | Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-02-26T16:58:19 | INFO     | src.pipeline | Rolling mean computed — window=5, NaN rows (excluded from signal): 4, valid rows: 9996
+2026-02-26T16:58:19 | INFO     | src.pipeline | Signal generated — valid rows: 9996, signal=1: 4989, signal=0: 5007
+2026-02-26T16:58:19 | INFO     | src.metrics | Metrics summary — rows_processed=10000, signal_rate=0.4991, latency_ms=16
+2026-02-26T16:58:19 | INFO     | src.metrics | Metrics written to metrics.json
+2026-02-26T16:58:19 | INFO     | run | Job completed successfully
+2026-02-26T16:58:19 | INFO     | run | ============================================================

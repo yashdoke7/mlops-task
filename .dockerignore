@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore
+tests/
+*.md
+Makefile
+.github/
+metrics.json
+run.log

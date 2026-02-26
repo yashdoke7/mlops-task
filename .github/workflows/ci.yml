@@ -1,0 +1,17 @@
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  docker-build-and-run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Build Docker image
+        run: docker build -t mlops-task .
+      - name: Run Docker container
+        run: docker run --rm mlops-task
+      - name: Run unit tests
+        run: |
+          pip install -r requirements.txt
+          pytest tests/ -v
